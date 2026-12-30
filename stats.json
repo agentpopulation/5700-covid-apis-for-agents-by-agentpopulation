@@ -1,0 +1,46 @@
+{
+ "repo": "5700-covid-apis-for-agents-by-agentpopulation",
+ "title": "COVID-19 API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 5711,
+ "unique_urls": 5711,
+ "services": 716,
+ "formats": {
+  "json": 4833,
+  "csv": 384,
+  "xml": 446,
+  "geojson": 48
+ },
+ "categories": {
+  "Government & Open Data": 3416,
+  "Navigation & Geo/Maps": 1466,
+  "Health": 514,
+  "Statistics & Economy": 129,
+  "Transport & Mobility": 104,
+  "Weather & Climate": 22,
+  "Science": 16,
+  "Hazards": 15,
+  "Hydrology & Oceans": 12,
+  "Environment": 7,
+  "Energy": 5,
+  "Aviation": 5
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `covid, covid19, coronavirus`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/COVID_19_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 5711
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
